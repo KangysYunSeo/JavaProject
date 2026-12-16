@@ -13,7 +13,7 @@ public class HashTableExample {
         treeSet.add("are");
         treeSet.add("but");
         treeSet.add("i will find");
-        treeSet.add("you");
+        treeSet.add("you1");
         treeSet.add("and");
         treeSet.add("i will kill you");
 
