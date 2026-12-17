@@ -5,7 +5,7 @@ import java.util.ArrayList;
 public class MemberTest {
     public static void main(String[] args){
         MemberDAO dao = new MemberDAO();
-        ArrayList<MemberDAO> list = dao.list();
+        ArrayList<MemberVo> list = dao.list();
 
         for(int i=0;i<list.size();i++){
             MemberVo data = (MemberVo) list.get(i);
